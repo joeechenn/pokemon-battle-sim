@@ -1,7 +1,7 @@
 //! Deterministic battle simulation core.
 //!
-//! The sim is a reducer: `step(state, intents) -> (new state, events)`, run at
-//! a fixed 30 ticks per second.
+//! The sim is a reducer: `step(&mut state, intents) -> events` updates the
+//! state in place, run at a fixed 30 ticks per second.
 //!
 //! Rules: fixed timestep, seeded RNG stored in state,
 //! integer math, no HashMap iteration, no I/O, entities in arrays
